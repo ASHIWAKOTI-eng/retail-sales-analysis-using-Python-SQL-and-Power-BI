@@ -1,4 +1,4 @@
-# Multi-Store Retail Analytics — SQL & Power BI Analysis
+# Multi-Store Retail Analytics — SQL, Python & Power BI Analysis
 
 ## 📌 Project Overview
 
@@ -396,7 +396,7 @@ GROUP BY quantity;
 ```sql
 SELECT 
     SUM(gross_sales) AS gross_sales,
-    SUM(discount * - 1) AS dsicount,
+    SUM(discount * - 1) AS discount,
     SUM(net_sales) AS net_sales,
     SUM(tax) AS tax,
     SUM(total_collected) AS total_collected,
@@ -761,7 +761,7 @@ SELECT
     units,
     transactions,
     net_sales / units AS avg_selling_price,
-    units / transactions AS units_per_transactoins,
+    units / transactions AS units_per_transactions,
     gross_profit_margin
 FROM
     category_cte;
