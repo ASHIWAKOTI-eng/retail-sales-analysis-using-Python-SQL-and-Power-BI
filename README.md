@@ -414,16 +414,14 @@ FROM
 ```sql
 WITH total_cte AS (
 	SELECT 
-		line_item_id, quantity * unit_cost AS total_cost
+		line_item_id, total_collected, quantity * unit_cost AS total_cost, tax,
+        gross_profit
 	FROM
 		transactions
 )
 SELECT
-	t.total_collected - tt.total_cost - t.tax, t.gross_profit
-FROM
-	transactions t
-JOIN
-	total_cte tt ON t.line_item_id = tt.line_item_id;
+total_collected - total_cost - tax as new_gross_profit, gross_profit
+from total_cte;
 ```
 
 #### **Query 07:** Total payment transactions.
