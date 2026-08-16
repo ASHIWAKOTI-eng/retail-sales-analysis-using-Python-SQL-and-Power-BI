@@ -1418,8 +1418,8 @@ The model above powers a 6-page report:
 
 Data Analyst | SQL | Data Analytics
 
-GitHub: https://github.com/ASHIWAKOTI-eng
-LinkedIn: https://www.linkedin.com/in/a-shiwakoti-b04702238/
+GitHub: (https://github.com/ashiwakoti-analytics)
+LinkedIn: (https://www.linkedin.com/in/a-shiwakoti-b04702238/)
 
 ## ⭐ Project Purpose
 
