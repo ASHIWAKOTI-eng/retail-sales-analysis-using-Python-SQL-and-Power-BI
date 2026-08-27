@@ -71,11 +71,11 @@ GROUP BY transactions;
 -- NOTE / FINDING:
 -- Transactions are multi-line orders. The recorded distribution
 -- includes:
--- 1 line: 327,448 transactions
+-- 1 line: 317,999 transactions
 -- 2 lines: 160,319 transactions
 -- 3 lines: 68,944 transactions
 -- 4 lines: 28,980 transactions
--- The average order contains approximately 1.65 line items.
+-- The average order contains approximately 1.67 line items.
 
 
 /* ------------------------------------------------------------
@@ -300,16 +300,16 @@ ORDER BY `year`;
 -- NOTE / FINDING:
 -- 2024:
 -- Net sales = $22,675,326.92
--- Transactions = 284,791
+-- Transactions = 280,270
 -- Gross profit = $12,544,958.43
--- AOV = $79.62
+-- AOV = $80.91
 -- Gross margin = 55.32%
 --
 -- 2025:
 -- Net sales = $23,919,846.35
--- Transactions = 300,900
+-- Transactions = 295,972
 -- Gross profit = $13,239,097.91
--- AOV = $79.49
+-- AOV = $80.82
 -- Gross margin = 55.35%
 --
 -- The business grew in 2025 primarily through higher transaction
