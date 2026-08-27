@@ -18,6 +18,7 @@ The project covers:
 ## Table of Contents
 
 - [Project Overview](#-project-overview)
+- [Dashboard Preview](#-dashboard-preview)
 - [Technologies Used](#️-technologies-used)
 - [Setup Instructions](#setup-instructions)
 - [Data Cleaning (Python / Jupyter Notebook)](#-data-cleaning-python--jupyter-notebook)
@@ -35,6 +36,16 @@ The project covers:
 - [Power BI Dashboard](#-power-bi-dashboard)
 - [Key Insights](#-key-insights)
 - [Author](#-author)
+
+---
+
+## 📊 Dashboard Preview
+
+The SQL analysis below feeds a 6-page Power BI report built on a proper star-schema model (full data model and all 6 pages are further down in [Power BI Dashboard](#-power-bi-dashboard)). A preview of the executive page:
+
+![Executive Dashboard](images/executive-dashboard.png)
+
+📄 One-page summary: [Retail POS Analysis Summary Report](Documentation/Retail_POS_Analysis_Summary_Report.pdf)
 
 ---
 
@@ -1419,8 +1430,7 @@ The model above powers a 6-page report:
 
 Data Analyst | SQL | Data Analytics
 
-GitHub: (https://github.com/ashiwakoti-analytics)
-LinkedIn: (https://www.linkedin.com/in/a-shiwakoti-b04702238/)
+[LinkedIn](https://www.linkedin.com/in/a-shiwakoti-b04702238/) • [GitHub](https://github.com/ashiwakoti-analytics)
 
 ## ⭐ Project Purpose
 
