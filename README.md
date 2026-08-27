@@ -371,7 +371,7 @@ FROM
 GROUP BY transactions;
 ```
 
-📌 **Finding:** Transactions are multi-line orders: 327,448 orders have 1 line item, 160,319 have 2, 68,944 have 3, and 28,980 have 4. The average order contains approximately 1.65 line items.
+📌 **Finding:** Transactions are multi-line orders: a317,999 orders have 1 line item, 160,319 have 2, 68,944 have 3, and 28,980 have 4. The average order contains approximately 1.67 line items.
 
 #### **Query 04:** Validate refund quantities.
 
@@ -573,8 +573,8 @@ ORDER BY `year`;
 
 | Year | Net Sales | Transactions | Gross Profit | AOV | Gross Margin |
 |---|---|---|---|---|---|
-| 2024 | $22,675,326.92 | 284,791 | $12,544,958.43 | $79.62 | 55.32% |
-| 2025 | $23,919,846.35 | 300,900 | $13,239,097.91 | $79.49 | 55.35% |
+| 2024 | $22,675,326.92 | 280,270 | $12,544,958.43 | $80.91 | 55.32% |
+| 2025 | $23,919,846.35 | 295,972 | $13,239,097.91 | $80.82 | 55.35% |
 
 The business grew in 2025 primarily through higher transaction volume, while AOV remained essentially flat.
 
@@ -1184,11 +1184,12 @@ GROUP BY frequency;
 
 📌 **Finding:**
 
-| Frequency Tier | Customers | Total Sales | Avg Sales/Customer | Sales Contribution |
-|---|---|---|---|---|
-| Medium frequency | 10,195 | $6.93M | — | — |
-| High frequency | 7,522 | $7.64M | $1,015.78 | 12.45% |
-| Very High Frequency | 1,036 | $1.43M | $1,385.01 (17.03 avg transactions/customer) | — |
+| Frequency Tier | Customers | Total Sales | Avg Sales/Customer | Avg Transactions/Customer | Sales Contribution |
+|---|---|---|---|---|---|
+| Low frequency | 1,246 | $450,236.94 | $361.35 | 4.38 | 2.74% |
+| Medium frequency | 10,195 | $6.93M | $680.21 | 8.33 | 42.13% |
+| High frequency | 7,522 | $7.64M | $1,015.78 | 12.45 | 46.42% |
+| Very High Frequency | 1,036 | $1.43M | $1,385.01 | 17.03 | 8.72% |
 
 Frequency is strongly associated with customer value.
 
@@ -1379,7 +1380,7 @@ The model above powers a 6-page report:
 ### Revenue & Sales Performance
 
 - **The business generated $46.60M in net sales and $25.78M in gross profit (55.34% margin) over 2024–2025**, growing from $22.68M (2024) to $23.92M (2025).
-  → Recommendation: 2025's growth came from transaction volume (284,791 → 300,900) rather than order size (AOV essentially flat at ~$79.5). Growth initiatives should focus on increasing basket size — e.g. bundling or upsell prompts at checkout — rather than just driving foot traffic.
+  → Recommendation: 2025's growth came from transaction volume (280,270 → 295,972) rather than order size (AOV essentially flat at ~$80.9). Growth initiatives should focus on increasing basket size — e.g. bundling or upsell prompts at checkout — rather than just driving foot traffic.
 
 ### Store Performance
 
